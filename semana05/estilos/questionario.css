@@ -1,0 +1,93 @@
+:root {
+    color-scheme: light;
+}
+
+body {
+    margin: 0;
+    padding: 24px 16px;
+    background: #eeeeee;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #111111;
+}
+
+h1 {
+    text-align: center;
+    font-size: 2rem;
+    margin: 8px 0 20px;
+}
+
+form {
+    max-width: 520px;
+    margin: 0 auto;
+    background: #c9c9c9;
+    border: 2px solid #9a9a9a;
+    border-radius: 8px;
+    padding: 20px 24px 24px;
+}
+
+p {
+    margin: 0 0 18px;
+}
+
+label {
+    display: block;
+    font-style: italic;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+label code {
+    font-style: normal;
+    background: #b5b5b5;
+    padding: 1px 4px;
+    border-radius: 3px;
+}
+
+input[type="text"],
+input[type="number"],
+textarea,
+select {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px 10px;
+    border: 1px solid #a8a8a8;
+    border-radius: 4px;
+    background: #ffffff;
+    font: inherit;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 90px;
+}
+
+pre.declaracao {
+    background: #1c1c1c;
+    color: #f1f1f1;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 0.95rem;
+    padding: 10px 14px;
+    margin: 0 0 8px;
+    border-radius: 2px;
+    overflow-x: auto;
+}
+
+button[type="submit"] {
+    display: block;
+    width: 100%;
+    margin-top: 4px;
+    padding: 12px;
+    background: #4338ca;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover {
+    background: #3730a3;
+}
