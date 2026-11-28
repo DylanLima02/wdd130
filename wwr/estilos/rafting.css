@@ -270,3 +270,215 @@ footer p {
         gap: 15px;
     }
 }
+
+/* =================================
+   PÁGINA DE CONTATO
+================================= */
+
+.informacoes-contato {
+    margin: 16px;
+    padding: 20px;
+}
+
+.informacoes-contato h2 {
+    margin-bottom: 20px;
+}
+
+/* Quadro azul com informações e mapa */
+.contato-detalhes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 25px;
+
+    padding: 25px;
+
+    background-color: var(--cor-primaria);
+    color: white;
+
+    border-radius: 8px;
+}
+
+/* Informações da empresa */
+.dados-empresa {
+    padding: 10px;
+}
+
+.dados-empresa h3 {
+    font-family: var(--fonte-titulo);
+    margin-bottom: 15px;
+    color: var(--cor-destaque2);
+}
+
+.dados-empresa p {
+    margin: 12px 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Mapa do Google */
+.mapa {
+    width: 100%;
+}
+
+.mapa iframe {
+    display: block;
+    width: 100%;
+    height: 280px;
+    border: none;
+    border-radius: 8px;
+}
+
+/* =================================
+   EQUIPE
+================================= */
+
+.equipe-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.equipe-container figure {
+    margin: 0;
+    text-align: center;
+}
+
+.equipe-container img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.equipe-container figcaption {
+    margin-top: 10px;
+    line-height: 1.5;
+}
+
+/* =================================
+   FORMULÁRIO
+================================= */
+
+.formulario-contato form {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+.formulario-contato form p {
+    margin: 15px 0;
+    padding: 0;
+}
+
+.formulario-contato label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+.formulario-contato input[type="text"],
+.formulario-contato input[type="email"],
+.formulario-contato textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: var(--fonte-body);
+}
+
+.formulario-contato fieldset {
+    padding: 15px;
+    margin: 15px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.formulario-contato legend {
+    padding: 0 5px;
+    font-weight: bold;
+}
+
+.formulario-contato fieldset label {
+    display: block;
+    margin: 10px 0;
+    font-weight: normal;
+}
+
+.formulario-contato input[type="radio"],
+.formulario-contato input[type="checkbox"] {
+    margin-right: 8px;
+}
+
+.formulario-contato .newsletter label {
+    display: flex;
+    align-items: center;
+}
+
+.formulario-contato button {
+    padding: 12px 25px;
+    background-color: var(--cor-primaria);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.formulario-contato button:hover {
+    background-color: var(--cor-secundaria);
+    color: white;
+}
+
+/* =================================
+   RESPONSIVIDADE
+================================= */
+
+@media screen and (max-width: 768px) {
+
+    .contato-detalhes {
+        grid-template-columns: 1fr;
+    }
+
+    .equipe-container {
+        grid-template-columns: 1fr;
+    }
+
+    .mapa iframe {
+        height: 250px;
+    }
+
+}
+
+.contato-formulario-mapa {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-items: start;
+    margin: 16px;
+}
+
+.contato-formulario-mapa form {
+    margin: 0;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+.contato-formulario-mapa .mapa {
+    margin: 0;
+    padding: 0;
+}
+
+.contato-formulario-mapa .mapa iframe {
+    width: 100%;
+    height: 400px;
+    border: none;
+    border-radius: 8px;
+}
+
+@media screen and (max-width: 768px) {
+    .contato-formulario-mapa {
+        grid-template-columns: 1fr;
+    }
+}
