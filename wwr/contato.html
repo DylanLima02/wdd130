@@ -73,15 +73,21 @@
                     <input type="email" id="email" name="email" required>
                 </p>
 
+                <p>Propósito da mensagem:</p>
+
                 <p>
-                    <label for="q3">Propósito da mensagem</label>
-                    <select id="q3" name="q3" required>
-                        <option value="" selected disabled>Escolha uma...</option>
-                        <option value="barra-estrela">Dúvidas</option>
-                        <option value="barra-barra">Contate nossa equipe</option>
-                        <option value="comentario-html">Agendamento</option>
-                        <option value="tralha">Parcerias</option>
-                    </select>
+                    <input type="radio" id="duvidas" name="proposito" value="duvidas" required>
+                    <label for="duvidas">Dúvidas</label>
+                </p>
+
+                <p>
+                    <input type="radio" id="agendamento" name="proposito" value="agendamento">
+                    <label for="agendamento">Agendamento</label>
+                </p>
+
+                <p>
+                    <input type="radio" id="parcerias" name="proposito" value="parcerias">
+                    <label for="parcerias">Parcerias</label>
                 </p>
 
                 <p>
@@ -90,8 +96,8 @@
                 </p>
 
                 <p class="newsletter">
-                    <label>
-                        <input type="checkbox" name="newsletter">
+                    <input type="checkbox" id="newsletter" name="newsletter">
+                    <label for="newsletter">
                         Quero receber a newsletter mensal
                     </label>
                 </p>
