@@ -8,8 +8,12 @@
 
 /* Cabeçalho, rodapé e conteúdo */
 
+footer {
+    max-width: 840px;
+    margin: 0 auto;
+}
+
 header,
-footer,
 .grid {
     max-width: 840px;
     margin: 0 auto;
